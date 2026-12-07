@@ -1,19 +1,17 @@
 <h1 align="left">Hi, I'm Madison!</h1>
 <h3 align="left">I'm currently a Master's of Computer Science student at Brown University, taking coursework across different areas of visual computing. I recently graduated from Brandeis University where I studied computer science and business. </h3>
 
-- 🔭 I’m currently working on **visualizing forest wildfire data**
+- 🔭 I’m currently working on **making an animated short**
 
 - 🌱 I’m currently learning **Maya**
 
-- In my free time, I like to **run, play soccer, paint, and bake**
-
 - 📫 How to reach me **madisoncsansone@gmail.com**
 
-- ⚡ Some things that I like: **The color green, being outside, soccer, coffee, exploring**
+- ⚡ Some things that I like: **The color green, painting, the outdoors, playing soccer**
 
 <h3 align="left">Recent Projects </h3>
 
-- [**In Progress: Visualization of Wildfire Recovery in California using GEDI and NDVI**](https://madisonsansone.github.io/csci2370-view2)
+- [**In Progress: Visualization of Wildfire Recovery in California using GEDI and NDVI**](https://madisonsansone.github.io/csci2370-wildfire-recovery/)
 
 - [**HCI Final Group Project:** "Global Path" Figma Mockup](https://github.com/madisonsansone/global-path-figma-mockup-interactions)
 
