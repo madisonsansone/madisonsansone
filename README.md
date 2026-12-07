@@ -16,7 +16,7 @@
 - [**HCI Final Group Project:** "Global Path" Figma Mockup](https://github.com/madisonsansone/global-path-figma-mockup-interactions)
 
 - [**Computer Security Final Paper:** A Deep Dive into DeepFakes: Dangers, Creation, and Protection](https://github.com/madisonsansone/deepfakes-security-paper)
-- [**Information Visualization Final Group Project:** Interactive Heart Disease Data Visualization](https://github.com/madisonsansone/interactive-data-visualization-cosi-116a)
+- [**Information Visualization Final Group Project:** Interactive Heart Disease Data Visualization](https://madisonsansone.github.io/interactive-data-visualization-cosi-116a/)
 - [**Creative Work Samples**](https://github.com/madisonsansone/artwork)
 
 <h3 align="left">Connect with me:</h3>
