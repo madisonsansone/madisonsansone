@@ -11,7 +11,7 @@
 
 <h3 align="left">Recent Projects </h3>
 
-- [**In Progress: Visualization of Wildfire Recovery in California using GEDI and NDVI**](https://madisonsansone.github.io/csci2370-wildfire-recovery/)
+- [**In Progress:** Visualization of Wildfire Recovery in California using GEDI and NDVI](https://madisonsansone.github.io/csci2370-wildfire-recovery/)
 
 - [**HCI Final Group Project:** "Global Path" Figma Mockup](https://github.com/madisonsansone/global-path-figma-mockup-interactions)
 
